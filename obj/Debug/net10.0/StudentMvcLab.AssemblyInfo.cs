@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudentMvcLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bc088e33369ad2a73289634479cdfea57a32e3f")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudentMvcLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudentMvcLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
